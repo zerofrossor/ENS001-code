@@ -1,0 +1,124 @@
+Dependencies for Project 'ENS001_BASIC_PRJ', Target 'ENS001_BASIC_PRJ': (DO NOT MODIFY !)
+F (.\USER\mian.c)(0x69830D76)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\mian.o --omf_browse .\objects\mian.crf --depend .\objects\mian.d)
+I (USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\FWLIB\include\ENS1_MTP.h)(0x65605CD4)
+I (F:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (.\FWLIB\include\ENS1_CLOCK.h)(0x68358098)
+I (.\FWLIB\include\ENS1_UART.h)(0x65605C74)
+I (.\FWLIB\include\ENS1_SPI.h)(0x65605FB4)
+F (.\FWLIB\source\ENS1_UART.c)(0x6566E57E)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_uart.o --omf_browse .\objects\ens1_uart.crf --depend .\objects\ens1_uart.d)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\FWLIB\include\ENS1_UART.h)(0x65605C74)
+I (.\FWLIB\include\ENS1_CLOCK.h)(0x68358098)
+I (.\FWLIB\include\ENS1_GPIO.h)(0x656546CC)
+F (.\FWLIB\source\ENS1_GPIO.c)(0x6565462A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_gpio.o --omf_browse .\objects\ens1_gpio.crf --depend .\objects\ens1_gpio.d)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\FWLIB\include\ENS1_GPIO.h)(0x656546CC)
+F (.\FWLIB\source\ENS1_MTP.c)(0x680B4F00)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_mtp.o --omf_browse .\objects\ens1_mtp.crf --depend .\objects\ens1_mtp.d)
+I (.\FWLIB\include\ENS1_MTP.h)(0x65605CD4)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+F (.\FWLIB\source\ENS1_CLOCK.c)(0x68358348)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_clock.o --omf_browse .\objects\ens1_clock.crf --depend .\objects\ens1_clock.d)
+I (.\FWLIB\include\ENS1_CLOCK.h)(0x68358098)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\FWLIB\source\ENS_ADC.c)(0x6567F130)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens_adc.o --omf_browse .\objects\ens_adc.crf --depend .\objects\ens_adc.d)
+I (.\FWLIB\include\ENS1_ADC.h)(0x6567F010)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\FWLIB\include\ENS1_GPIO.h)(0x656546CC)
+I (.\FWLIB\include\ENS1_CLOCK.h)(0x68358098)
+I (.\FWLIB\include\ENS1_ANAC.h)(0x6567EDE4)
+F (.\FWLIB\source\retarget.c)(0x65654958)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\retarget.o --omf_browse .\objects\retarget.crf --depend .\objects\retarget.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\time.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\rt_misc.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\FWLIB\source\ENS1_ANAC.c)(0x6567F2AC)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_anac.o --omf_browse .\objects\ens1_anac.crf --depend .\objects\ens1_anac.d)
+I (.\FWLIB\include\ens1_anac.h)(0x6567EDE4)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\FWLIB\include\ENS1_GPIO.h)(0x656546CC)
+I (.\FWLIB\include\ENS1_CLOCK.h)(0x68358098)
+I (.\FWLIB\include\ENS1_ADC.h)(0x6567F010)
+F (.\FWLIB\source\ENS1_SPI.c)(0x656826F6)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\ens1_spi.o --omf_browse .\objects\ens1_spi.crf --depend .\objects\ens1_spi.d)
+I (.\FWLIB\include\ENS1_SPI.h)(0x65605FB4)
+I (.\USER\my_header.h)(0x65605DF6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\math.h)(0x5475F2FE)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+I (.\FWLIB\include\ENS1_GPIO.h)(0x656546CC)
+F (.\CORE\system_CMSDK_CM0.c)(0x63648DE6)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\CORE\INCLUDE -I.\USER -I.\FWLIB\include-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DARMCM0-o .\objects\system_cmsdk_cm0.o --omf_browse .\objects\system_cmsdk_cm0.crf --depend .\objects\system_cmsdk_cm0.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\CORE\INCLUDE\CMSDK_CM0.h)(0x64D5ADE6)
+I (.\CORE\INCLUDE\core_cm0.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmInstr.h)(0x63648DE6)
+I (.\CORE\INCLUDE\core_cmFunc.h)(0x63648DE6)
+I (.\CORE\INCLUDE\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\CORE\ARM\startup_CMSDK_CM0.s)(0x6365EF56)(--cpu Cortex-M0 --li --pd "__EVAL SETA 1" -g --apcs=interwork --pd "__MICROLIB SETA 1"-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\ENS001新版本\0. 新代码\2-2. 按钮控制灯光-SPI从机\9、ENS_SPI-SLAVE_DEMO\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 514" --pd "ARMCM0 SETA 1"--list .\listings\startup_cmsdk_cm0.lst --xref -o .\objects\startup_cmsdk_cm0.o --depend .\objects\startup_cmsdk_cm0.d)

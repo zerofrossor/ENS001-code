@@ -1,0 +1,48 @@
+Dependencies for Project 'test', Target 'ENS_PULSE_TEST': (DO NOT MODIFY !)
+F (.\source\main.c)(0x682F6511)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (.\common\retarget\uart_stdout.h)(0x60C0A9FA)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+I (source\boost_select.h)(0x64199132)
+F (.\source\boost_select.c)(0x64FEDF2A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\boost_select.o --omf_browse .\objects\boost_select.crf --depend .\objects\boost_select.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\ARM\startup_CMSDK_CM0.s)(0x6365EF56)(--cpu Cortex-M0 --li --pd "__EVAL SETA 1" -g --apcs=interwork --pd "__MICROLIB SETA 1"-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0--pd "__UVISION_VERSION SETA 514" --pd "_RTE_ SETA 1" --pd "ARMCM0 SETA 1"--list .\listings\startup_cmsdk_cm0.lst --xref -o .\objects\startup_cmsdk_cm0.o --depend .\objects\startup_cmsdk_cm0.d)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\CMSDK_driver.c)(0x63648DE6)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\cmsdk_driver.o --omf_browse .\objects\cmsdk_driver.crf --depend .\objects\cmsdk_driver.d)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\system_CMSDK_CM0.c)(0x63648DE6)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\system_cmsdk_cm0.o --omf_browse .\objects\system_cmsdk_cm0.crf --depend .\objects\system_cmsdk_cm0.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\retarget\uart_stdout.c)(0x6422FAC2)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\uart_stdout.o --omf_browse .\objects\uart_stdout.crf --depend .\objects\uart_stdout.d)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\retarget\retarget.c)(0x611B6514)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I.\common\cmsis\CMSIS\Include -I.\common\cmsis\Device\ARM\CMSDK_CM0\Include -I.\common\retarget -I.\source-I "C:\Users\Windows\Desktop\毕业论文相关\12. 电刺激的转化项目\原型机研制\电刺激模块\测试\ENS001\01 2通道ENS开发板资料（新版）\7. 20250218新测试\5、例程\串口调节刺激参数控制开关i2c控制\2、ENS_PULSE_TEST\RTE"-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\CMSIS\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0\Device\ARM\ARMCM0\Include-I F:\Keil_v5\ARM\PACK\ARM\CMSIS\4.2.0-D__UVISION_VERSION="514" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\retarget.o --omf_browse .\objects\retarget.crf --depend .\objects\retarget.d)
+I (F:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\time.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\rt_misc.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (F:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)

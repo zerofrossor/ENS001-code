@@ -1,0 +1,38 @@
+Dependencies for Project 'test', Target 'GC1_Test': (DO NOT MODIFY !)
+F (.\source\main.c)(0x640A8968)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I .\common\cmsis\CMSIS\Include -I .\common\cmsis\Device\ARM\CMSDK_CM0\Include -I .\common\retarget-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0-D__UVISION_VERSION="522" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x57F606B8)
+I (.\common\retarget\uart_stdout.h)(0x60C0A9FA)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\ARM\startup_CMSDK_CM0.s)(0x6365EF56)(--cpu Cortex-M0 --li -g --apcs=interwork --pd "__MICROLIB SETA 1"-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0--pd "__UVISION_VERSION SETA 522" --pd "_RTE_ SETA 1" --pd "ARMCM0 SETA 1"--list .\listings\startup_cmsdk_cm0.lst --xref -o .\objects\startup_cmsdk_cm0.o --depend .\objects\startup_cmsdk_cm0.d)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\CMSDK_driver.c)(0x63648DE6)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I .\common\cmsis\CMSIS\Include -I .\common\cmsis\Device\ARM\CMSDK_CM0\Include -I .\common\retarget-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0-D__UVISION_VERSION="522" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\cmsdk_driver.o --omf_browse .\objects\cmsdk_driver.crf --depend .\objects\cmsdk_driver.d)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\cmsis\Device\ARM\CMSDK_CM0\Source\system_CMSDK_CM0.c)(0x63648DE6)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I .\common\cmsis\CMSIS\Include -I .\common\cmsis\Device\ARM\CMSDK_CM0\Include -I .\common\retarget-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0-D__UVISION_VERSION="522" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\system_cmsdk_cm0.o --omf_browse .\objects\system_cmsdk_cm0.crf --depend .\objects\system_cmsdk_cm0.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\retarget\uart_stdout.c)(0x6365F9D6)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I .\common\cmsis\CMSIS\Include -I .\common\cmsis\Device\ARM\CMSDK_CM0\Include -I .\common\retarget-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0-D__UVISION_VERSION="522" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\uart_stdout.o --omf_browse .\objects\uart_stdout.crf --depend .\objects\uart_stdout.d)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\CMSDK_CM0.h)(0x63660EEC)
+I (.\common\cmsis\CMSIS\Include\core_cm0.h)(0x63648DE6)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
+I (.\common\cmsis\CMSIS\Include\core_cmInstr.h)(0x63648DE6)
+I (.\common\cmsis\CMSIS\Include\core_cmFunc.h)(0x63648DE6)
+I (.\common\cmsis\Device\ARM\CMSDK_CM0\Include\system_CMSDK_CM0.h)(0x63648DE6)
+F (.\common\retarget\retarget.c)(0x611B6514)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O0 --apcs=interwork --split_sections -I .\common\cmsis\CMSIS\Include -I .\common\cmsis\Device\ARM\CMSDK_CM0\Include -I .\common\retarget-IC:\Users\admin\Desktop\ALL_SOURCE\ENS001\ENS001客户资料20230130\正常版本（所有功能都可使用）\ENS001波形测试\方波\uart_tests\RTE\_GC1_Test-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\CMSIS\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0\Device\ARM\ARMCM0\Include-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.0-D__UVISION_VERSION="522" -D_RTE_ -DARMCM0 -DCORTEX_M0-o .\objects\retarget.o --omf_browse .\objects\retarget.crf --depend .\objects\retarget.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x57F606B8)
+I (C:\Keil_v5\ARM\ARMCC\include\time.h)(0x57F606B8)
+I (C:\Keil_v5\ARM\ARMCC\include\rt_misc.h)(0x57F606B8)
+I (C:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x57F606B8)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x57F606B8)
